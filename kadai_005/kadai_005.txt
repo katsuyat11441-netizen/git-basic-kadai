@@ -12,25 +12,18 @@ d-----        2026/08/06      9:41                git_challenge
 PS C:\Users\katsu> cd git_challenge
 PS C:\Users\katsu\git_challenge> git init
 Initialized empty Git repository in C:/Users/katsu/git_challenge/.git/
+PS C:\Users\katsu\git_challenge> git rm hello_world.txt
+PS C:\Users\katsu\git_challenge> echo "Hello,world!">>hello_world.txt
 PS C:\Users\katsu\git_challenge> git add hello_world.txt
-PS C:\Users\katsu\git_challenge> git commit -m"文章を追加しました。"
-[main (root-commit) 29e766b] 文章を追加しました。
+PS C:\Users\katsu\git_challenge> git commit -m"1回目のコミット"
+[main b8e6fca] 1回目のコミット
  1 file changed, 0 insertions(+), 0 deletions(-)
  create mode 100644 hello_world.txt
+PS C:\Users\katsu\git_challenge> echo "こんにちは,世界!" >> hello_world.txt
 PS C:\Users\katsu\git_challenge> git add hello_world.txt
-PS C:\Users\katsu\git_challenge> git commit -m"文章を追加しました"
-[main caa202c] 文章を追加しました
- 1 file changed, 2 insertions(+)
-PS C:\Users\katsu\git_challenge> git status
-On branch main
-nothing to commit, working tree clean
-PS C:\Users\katsu\git_challenge> git log 
-commit caa202c21459b33a0034525503a1e81dfe2c0de9 (HEAD -> main)
-Author: unknown <katsuya.t.11441@gmail.com>
-Date:   Thu Aug 6 09:53:12 2026 +0900
-
-    文章を追加しました
-
-commit 29e766b12f2345da134ac0ab3e50cd279604fc3f
-Author: unknown <katsuya.t.11441@gmail.com>
-Date:   Thu Aug 6 09:49:05 2026 +0900
+PS C:\Users\katsu\git_challenge> git commit -m"2回目のコミット"
+[main 033186e] 2回目のコミット
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\katsu\git_challenge> git log --oneline
+033186e (HEAD -> main) 2回目のコミット
+b8e6fca 1回目のコミット
