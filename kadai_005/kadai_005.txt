@@ -12,7 +12,6 @@ d-----        2026/08/06      9:41                git_challenge
 PS C:\Users\katsu> cd git_challenge
 PS C:\Users\katsu\git_challenge> git init
 Initialized empty Git repository in C:/Users/katsu/git_challenge/.git/
-PS C:\Users\katsu\git_challenge> git rm hello_world.txt
 PS C:\Users\katsu\git_challenge> echo "Hello,world!">>hello_world.txt
 PS C:\Users\katsu\git_challenge> git add hello_world.txt
 PS C:\Users\katsu\git_challenge> git commit -m"1回目のコミット"
